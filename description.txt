@@ -1,0 +1,3 @@
+**AI Fashion Recommendation System**
+
+An AI Fashion Recommendation System is a smart application that suggests suitable outfits to users based on their personal preferences, fashion trends, favourite colours, clothing styles, and occasions. Users can select their preferred clothing categories, and the system analyses their choices to recommend matching outfits. It helps users save time, discover new fashion styles, and make better clothing decisions through personalized AI-based recommendations.
